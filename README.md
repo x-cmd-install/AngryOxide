@@ -32,27 +32,27 @@ Total: **14,143** lines of code across **67** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.9.2` (2025-12-20)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-04
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 2,029 · **Forks**: 136 · **Open issues**: 50 · **Contributors**: 7
+- **Stars**: 2,030 · **Forks**: 136 · **Open issues**: 50 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 18 · **Open PRs**: 5 · **Closed issues**: 31 · **Open issues**: 19 · **Commits**: 1122
+- **Releases**: 35 · **Merged PRs**: 18 · **Open PRs**: 5 · **Closed issues**: 31 · **Open issues**: 19 · **Commits**: 1123
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 2 | 0 | 2 | 26 |
-| last60d | 2026-10-03 | 0 | 0 | 4 | 0 | 2 | 56 |
-| 90d | 2026-09-03 | 0 | 0 | 4 | 0 | 2 | 86 |
-| last180d | 2026-06-05 | 0 | 0 | 4 | 0 | 4 | 175 |
-| 360d | 2025-12-07 | 1 | 0 | 5 | 1 | 7 | 356 |
-| last720d | 2024-12-12 | 2 | 3 | 5 | 6 | 16 | 728 |
+| 30d | 2026-11-04 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 4 | 0 | 2 | 0 |
+| 90d | 2026-09-05 | 0 | 0 | 4 | 0 | 2 | 0 |
+| last180d | 2026-06-07 | 0 | 0 | 4 | 0 | 4 | 0 |
+| 360d | 2025-12-09 | 1 | 0 | 5 | 1 | 7 | 0 |
+| last720d | 2024-12-14 | 2 | 3 | 5 | 6 | 16 | 727 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for AngryOxide lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:20:02Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:35:29Z._
